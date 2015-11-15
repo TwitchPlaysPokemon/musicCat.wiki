@@ -1,6 +1,7 @@
 things musicCat must do (fulfilled in preferred order):
 
 * (X) use a selector to determine the next song from a category, as well as providing an easy way to implement a new selector
+* (X) do a sort of auto-correct for typo'd song IDs when a user requests a song or such (fuzzy matching)
 * (X) call and use Winamp to play all songs [parsing the metadata]
 * ( ) edit change or update song's specific volume
 * ( ) able to assign a gameID a song volume across the board
