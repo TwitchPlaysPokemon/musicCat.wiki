@@ -4,6 +4,7 @@ things musicCat must be able to do:
 * ( ) call and use Winamp to play all songs [parsing the metadata]
 * ( ) edit change or update ratings for songs
 * ( ) change a specific song's cooldown period by assigning a slowed or throttled tag (18 hours or 30 hours instead of 6 hours)
+* ( ) Have a config file for changing the following: path to metadata, default volume for winamp
 
 by default, there should be these selectors
 
