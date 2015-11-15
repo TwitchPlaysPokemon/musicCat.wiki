@@ -2,6 +2,8 @@ things musicCat must do (fulfilled in preferred order):
 
 * ( ) use a selector to determine the next song from a category, as well as providing an easy way to implement a new selector
 * ( ) call and use Winamp to play all songs [parsing the metadata]
+* ( ) edit change or update song's specific volume
+* ( ) able to assign a gameID a song volume across the board
 * ( ) edit change or update ratings for songs
 * ( ) change a specific song's cooldown period by assigning a slowed or throttled tag (18 hours or 30 hours instead of 6 hours)
 * ( ) Have a config file for changing the following: path to metadata, default volume for winamp, whether the debug menu is being used
