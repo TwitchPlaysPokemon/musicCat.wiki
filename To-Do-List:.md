@@ -11,4 +11,6 @@ by default, there should be these selectors
 
 * random song from a category selector
 * random by rating weight
-* play a specific song
+* play a specific song by songID
+* play a specific hardcoded song
+* play a specific game's songs by category, raise an exception and default to random song by category if no song in that category exists
