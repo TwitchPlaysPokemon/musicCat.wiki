@@ -1,4 +1,4 @@
-things musicCat must do:
+things musicCat must do (fulfilled in preferred order):
 
 * ( ) use a selector to determine the next song from a category, as well as providing an easy way to implement a new selector
 * ( ) call and use Winamp to play all songs [parsing the metadata]
