@@ -12,9 +12,9 @@ things musicCat must do (fulfilled in preferred order):
 
 clarification about the way to set volume:
 
-if a song does not have a set volume, it defaults to the game volume.
-if a game does not have a set volume, it defaults to the master volume.
-Master volume is set in the config.yaml or config.txt, whichever works for the programmer to implement.
+* if a song does not have a set volume, it defaults to the game volume.
+* if a game does not have a set volume, it defaults to the master volume.
+* Master volume is set in the config.yaml or config.txt, whichever works for the programmer to implement.
 
 by default, there should be these selectors:
 
