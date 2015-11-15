@@ -10,7 +10,13 @@ things musicCat must do (fulfilled in preferred order):
 * ( ) Have a config file for changing the following: path to metadata, default volume for winamp, whether the debug menu is being used
 * ( ) comply with PEP 8 standards ( https://www.python.org/dev/peps/pep-0008/ ).
 
-by default, there should be these selectors
+clarification about the way to set volume:
+
+if a song does not have a set volume, it defaults to the game volume.
+if a game does not have a set volume, it defaults to the master volume.
+Master volume is set in the config.yaml or config.txt, whichever works for the programmer to implement.
+
+by default, there should be these selectors:
 
 * random song from a category selector
 * random by rating weight
