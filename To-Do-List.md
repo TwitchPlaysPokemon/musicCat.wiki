@@ -7,7 +7,7 @@ things musicCat must do (fulfilled in preferred order):
 * ( ) able to assign a gameID a song volume across the board
 * ( ) edit change or update ratings for songs
 * ( ) change a specific song's cooldown period by assigning a slowed or throttled tag (18 hours or 30 hours instead of 6 hours)
-* ( ) Have a config file for changing the following: path to metadata, default volume for winamp, whether the debug menu is being used
+* (X) Have a config file for changing the following: path to metadata, default volume for winamp, whether the debug menu is being used
 * ( ) comply with PEP 8 standards ( https://www.python.org/dev/peps/pep-0008/ ).
 
 clarification about the way to set volume:
