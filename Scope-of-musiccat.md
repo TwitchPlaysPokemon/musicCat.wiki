@@ -1,10 +1,12 @@
-Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat on initializing (library path, etc)
+Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat on initializing (library path, winamp playlist storage directory (default to tempfile made directory), etc)
 
-* on init, call refresh function to combine metadata in recursive music library folders into a big metadata (library path passed via argument), make a dict and pass that to tpp (refresh_song_list)
+* on init, combine metadata in recursive music library folders into a big metadata (library path passed via argument), store as named tuples on MusicCat object (song_id -> song_tuple)
 * play a specific song
-* play a random song (from a category)
-* search for a song or game and return metadata dict
-* set winamp's volume
-* optionally, pause winamp and play winamp functions
+* search for songs matching arbitrary string query
+* get metadata of specific song
+* set volume
+* command-line access to all of the above functionality
 
-Musiccat should not touch the DB. Everything else in the program only knows about songids; only musiccat should know the BRSTM path/category
+No database access.
+
+No file access other than metadata reading, winamp playlist generation and checking that each song file exists.
