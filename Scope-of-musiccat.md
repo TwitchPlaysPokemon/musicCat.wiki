@@ -15,3 +15,5 @@ Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat o
 No database access.
 
 No file access other than metadata reading, winamp playlist generation and checking that each song file exists.
+
+Song/series delay is not handled here.
