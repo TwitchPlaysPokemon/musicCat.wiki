@@ -7,7 +7,7 @@ Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat o
 * set volume
 * pause
 * resume
-* command-line access to all of the above functionality
+* command-line access to all of the above functionality (also command to print the number of songs)
 
 No database access.
 
