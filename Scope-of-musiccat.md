@@ -5,6 +5,8 @@ Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat o
 * search for songs matching arbitrary string query
 * get metadata of specific song
 * set volume
+* pause
+* resume
 * command-line access to all of the above functionality
 
 No database access.
