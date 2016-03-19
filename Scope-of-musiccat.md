@@ -15,4 +15,6 @@ No database access.
 
 No file access other than metadata reading, winamp playlist generation and checking that each song file exists.
 
+Categories don't matter to you.
+
 `search` method should accept a string query provided by a human and yield each result (score, song_id) in order from most likely match to least likely.
