@@ -1,7 +1,7 @@
 Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat on initializing (library path, winamp playlist storage directory (default to tempfile made directory), etc)
 
 * on init, combine metadata in recursive music library folders into a big metadata (library path passed via argument), store as named tuples on MusicCat object (song_id -> song_tuple)
-* play(songid)
+* play(song_id)
 * search() for songs matching arbitrary string query
 * get metadata of specific song
 * set_volume(volume) from 0.0 to 1.0
