@@ -7,9 +7,7 @@ Scope: Wrapper for Winamp and Music library. Necessary info passed to musiccat o
 * set_volume(volume) from 0.0 to 1.0
 * pause()
 * resume()
-* command-line access to all of the above functionality (also command to print the number of songs)
-* print number of songs
-* print number of songs for given category
+* command-line access to all of the above functionality (also command to print the number of songs and per-category number of songs)
 
 No database access.
 
